@@ -1,13 +1,6 @@
 [
   {
     "source": "Hugging Face",
-    "title": "Where scientists draw the line on AI agents",
-    "summary": "",
-    "link": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
-    "published": "Wed, 25 Nov 2026 18:52:55 GMT"
-  },
-  {
-    "source": "Hugging Face",
     "title": "An Indic Voice Agent with CUGA",
     "summary": "",
     "link": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
@@ -40,20 +33,6 @@
     "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_app_Android_social_share.max-600x600.format-webp.webp\" />The Google Gemini app now supports lower-memory Android devices. Access Gemini Live and custom image creation on your phone. Download the app today.",
     "link": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
     "published": "Wed, 18 Nov 2026 17:00:00 +0000"
-  },
-  {
-    "source": "Hugging Face",
-    "title": "180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers",
-    "summary": "",
-    "link": "https://huggingface.co/blog/moe-expert-streaming",
-    "published": "Wed, 18 Nov 2026 00:00:00 GMT"
-  },
-  {
-    "source": "Hugging Face",
-    "title": "Rumble-2-Flash: an open 0.5B speech model for 40+ languages",
-    "summary": "",
-    "link": "https://huggingface.co/blog/rumble-2-flash",
-    "published": "Wed, 18 Nov 2026 00:00:00 GMT"
   },
   {
     "source": "Google AI",
@@ -106,16 +85,16 @@
   },
   {
     "source": "OpenAI",
-    "title": "How iFood scales coding agents across 15,000 repositories",
-    "summary": "",
-    "link": "https://openai.com/business/customer-stories/ifood",
+    "title": "Clay helps sales teams win with Codex and ChatGPT",
+    "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
+    "link": "https://openai.com/business/customer-stories/clay-plugins-openai",
     "published": "Tue, 24 Nov 2026 00:00:00 GMT"
   },
   {
     "source": "OpenAI",
-    "title": "Clay helps sales teams win with Codex and ChatGPT",
-    "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
-    "link": "https://openai.com/business/customer-stories/clay-plugins-openai",
+    "title": "How iFood scales coding agents across 15,000 repositories",
+    "summary": "",
+    "link": "https://openai.com/business/customer-stories/ifood",
     "published": "Tue, 24 Nov 2026 00:00:00 GMT"
   },
   {
@@ -140,25 +119,11 @@
     "published": "Tue, 10 Nov 2026 14:00:00 +0000"
   },
   {
-    "source": "Google AI",
-    "title": "Google Cloud launches Gemini for healthcare.",
-    "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/social_share_NWQpgus.max-600x600.format-webp.webp\" />Google Cloud launches Gemini for healthcare to unify clinical data and automate workflows. Reduce administrative burnout. See how it works.",
-    "link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare/",
-    "published": "Tue, 10 Nov 2026 13:00:00 +0000"
-  },
-  {
     "source": "Hugging Face",
     "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
     "summary": "",
     "link": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
     "published": "Thu, 26 Nov 2026 11:37:17 GMT"
-  },
-  {
-    "source": "Hugging Face",
-    "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-    "summary": "",
-    "link": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-    "published": "Thu, 26 Nov 2026 05:05:36 GMT"
   },
   {
     "source": "Hugging Face",
@@ -182,27 +147,6 @@
     "published": "Thu, 19 Nov 2026 17:00:00 +0000"
   },
   {
-    "source": "OpenAI",
-    "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
-    "summary": "Learn how OpenAI built the Performance Factory, a system of Codex-powered workflows that finds and fixes performance issues to help keep ChatGPT fast.",
-    "link": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
-    "published": "Thu, 19 Nov 2026 08:00:00 GMT"
-  },
-  {
-    "source": "OpenAI",
-    "title": "See PR scans in action",
-    "summary": "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow.",
-    "link": "https://openai.com/business/learn/pr-scans-demo",
-    "published": "Thu, 19 Nov 2026 00:00:00 GMT"
-  },
-  {
-    "source": "OpenAI",
-    "title": "Deploying Daybreak Red",
-    "summary": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
-    "link": "https://openai.com/business/learn/deploying-daybreak-red",
-    "published": "Thu, 19 Nov 2026 00:00:00 GMT"
-  },
-  {
     "source": "Google AI",
     "title": "Google Search gets a major upgrade with Gemini 4 Hydrogen",
     "summary": "Rotating carousel of cards with text \"Gemini 4 Hydrogen\" \"Now in Google Search\" and examples from the Google Search UI",
@@ -210,18 +154,81 @@
     "published": "Thu, 12 Nov 2026 18:00:00 +0000"
   },
   {
-    "source": "Google AI",
-    "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
-    "summary": "Text \"Gemini Introducing Gemini Omni 1.2 Flash\" surroudned by images of a beehive, animals in conversation, a squid, and a woman walking down a street",
-    "link": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/",
-    "published": "Thu, 05 Nov 2026 17:00:00 +0000"
-  },
-  {
     "source": "OpenAI",
     "title": "Perplexity and Intelligence",
     "summary": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.",
     "link": "https://openai.com/index/perplexity-and-intelligence",
     "published": "Sun, 22 Nov 2026 00:00:00 GMT"
+  },
+  {
+    "source": "Hugging Face",
+    "title": "State of Open Source on Hugging Face: Fall 2026",
+    "summary": "",
+    "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+    "published": "Mon, 30 Nov 2026 22:15:02 GMT"
+  },
+  {
+    "source": "Google AI",
+    "title": "How agents are reshaping software engineering",
+    "summary": "Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt.",
+    "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+    "published": "Mon, 30 Nov 2026 17:00:00 +0000"
+  },
+  {
+    "source": "Hugging Face",
+    "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+    "summary": "",
+    "link": "https://huggingface.co/blog/allenai/olmicro",
+    "published": "Mon, 30 Nov 2026 16:17:39 GMT"
+  },
+  {
+    "source": "Hugging Face",
+    "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+    "summary": "",
+    "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+    "published": "Mon, 30 Nov 2026 15:10:01 GMT"
+  },
+  {
+    "source": "Google AI",
+    "title": "We're rolling out a new model training control for Search Services History.",
+    "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-600x600.format-webp.webp\" />Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+    "link": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+    "published": "Mon, 30 Nov 2026 15:00:00 +0000"
+  },
+  {
+    "source": "Hugging Face",
+    "title": "AutoFA: Towards Targeted AI Improvement",
+    "summary": "",
+    "link": "https://huggingface.co/blog/nvidia/autofa",
+    "published": "Mon, 30 Nov 2026 13:56:10 GMT"
+  },
+  {
+    "source": "Hugging Face",
+    "title": "Edge AI in wonderland",
+    "summary": "",
+    "link": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+    "published": "Mon, 30 Nov 2026 11:16:32 GMT"
+  },
+  {
+    "source": "OpenAI",
+    "title": "Netomi unlocks the agentic web for the enterprise",
+    "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+    "link": "https://openai.com/business/customer-stories/netomi-2026",
+    "published": "Mon, 30 Nov 2026 08:00:00 GMT"
+  },
+  {
+    "source": "OpenAI",
+    "title": "People must remain in control of the future",
+    "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+    "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+    "published": "Mon, 30 Nov 2026 00:00:00 GMT"
+  },
+  {
+    "source": "OpenAI",
+    "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+    "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+    "link": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+    "published": "Mon, 30 Nov 2026 00:00:00 GMT"
   },
   {
     "source": "OpenAI",
@@ -264,13 +271,6 @@
     "summary": "tbd",
     "link": "https://blog.google/products-and-platforms/products/maps/ask-maps-holiday-travel-features-2026/",
     "published": "Mon, 16 Nov 2026 14:00:00 +0000"
-  },
-  {
-    "source": "Hugging Face",
-    "title": "Hugging Face and OpenRouter join forces to make open-weight models easy to run",
-    "summary": "",
-    "link": "https://huggingface.co/blog/openrouter",
-    "published": "Mon, 16 Nov 2026 00:00:00 GMT"
   },
   {
     "source": "Hugging Face",
