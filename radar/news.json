@@ -1,13 +1,6 @@
 [
   {
     "source": "Hugging Face",
-    "title": "An Indic Voice Agent with CUGA",
-    "summary": "",
-    "link": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
-    "published": "Wed, 25 Nov 2026 10:22:09 GMT"
-  },
-  {
-    "source": "Hugging Face",
     "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
     "summary": "",
     "link": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
@@ -119,6 +112,27 @@
     "published": "Tue, 10 Nov 2026 14:00:00 +0000"
   },
   {
+    "source": "OpenAI",
+    "title": "OpenAI and AWS expand partnership at re:Invent",
+    "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+    "link": "https://openai.com/index/openai-aws-reinvent-2026",
+    "published": "Tue, 01 Dec 2026 16:30:00 GMT"
+  },
+  {
+    "source": "Hugging Face",
+    "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+    "summary": "",
+    "link": "https://huggingface.co/blog/allenai/dr-tulu2",
+    "published": "Tue, 01 Dec 2026 15:56:55 GMT"
+  },
+  {
+    "source": "Hugging Face",
+    "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+    "summary": "",
+    "link": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+    "published": "Tue, 01 Dec 2026 15:50:26 GMT"
+  },
+  {
     "source": "Hugging Face",
     "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
     "summary": "",
@@ -173,13 +187,6 @@
     "summary": "Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt.",
     "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
     "published": "Mon, 30 Nov 2026 17:00:00 +0000"
-  },
-  {
-    "source": "Hugging Face",
-    "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-    "summary": "",
-    "link": "https://huggingface.co/blog/allenai/olmicro",
-    "published": "Mon, 30 Nov 2026 16:17:39 GMT"
   },
   {
     "source": "Hugging Face",
@@ -291,13 +298,6 @@
     "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
     "summary": "Hebbia tested GPT-6 Astra for financial research. Its prerelease evaluations found gains in source coverage, citation relevance, and presentation quality.",
     "link": "https://openai.com/business/customer-stories/hebbia",
-    "published": "Fri, 20 Nov 2026 00:00:00 GMT"
-  },
-  {
-    "source": "OpenAI",
-    "title": "Can AI help scientists identify promising drug candidates?",
-    "summary": "MedChemBench evaluates how well AI models interpret molecular structures, reason from experimental evidence, and select compounds in early drug discovery.",
-    "link": "https://openai.com/index/introducing-medchembench",
     "published": "Fri, 20 Nov 2026 00:00:00 GMT"
   },
   {
