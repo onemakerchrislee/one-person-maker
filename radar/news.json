@@ -7,20 +7,6 @@
     "published": "Wed, 25 Nov 2026 00:00:00 GMT"
   },
   {
-    "source": "Hugging Face",
-    "title": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
-    "summary": "",
-    "link": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
-    "published": "Wed, 18 Nov 2026 19:54:56 GMT"
-  },
-  {
-    "source": "Hugging Face",
-    "title": "Why your fine-tuning job takes longer than the FLOPs say",
-    "summary": "",
-    "link": "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time",
-    "published": "Wed, 18 Nov 2026 18:53:43 GMT"
-  },
-  {
     "source": "Google AI",
     "title": "The Gemini app is now available on lower-memory Android devices.",
     "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_app_Android_social_share.max-600x600.format-webp.webp\" />The Google Gemini app now supports lower-memory Android devices. Access Gemini Live and custom image creation on your phone. Download the app today.",
@@ -47,6 +33,69 @@
     "summary": "A portrait of Dr Nontobeko Ntombela, Senior Lecturer, Department of Curatorial, Public and Visual Cultures, Wits School of Arts, University of the Witwatersrand",
     "link": "https://blog.google/company-news/outreach-and-initiatives/arts-culture/esther-mahlangu/",
     "published": "Wed, 11 Nov 2026 09:00:00 +0000"
+  },
+  {
+    "source": "OpenAI",
+    "title": "The demand for frontier intelligence",
+    "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+    "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
+    "published": "Wed, 02 Dec 2026 20:00:00 GMT"
+  },
+  {
+    "source": "OpenAI",
+    "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+    "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+    "link": "https://openai.com/business/customer-stories/leave-a-nest",
+    "published": "Wed, 02 Dec 2026 20:00:00 GMT"
+  },
+  {
+    "source": "Hugging Face",
+    "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+    "summary": "",
+    "link": "https://huggingface.co/blog/allenai/molmoweb2",
+    "published": "Wed, 02 Dec 2026 15:59:23 GMT"
+  },
+  {
+    "source": "Hugging Face",
+    "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+    "summary": "",
+    "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+    "published": "Wed, 02 Dec 2026 15:06:47 GMT"
+  },
+  {
+    "source": "OpenAI",
+    "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+    "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+    "link": "https://openai.com/index/expanding-our-salesforce-partnership",
+    "published": "Wed, 02 Dec 2026 01:05:00 GMT"
+  },
+  {
+    "source": "OpenAI",
+    "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+    "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+    "link": "https://openai.com/business/customer-stories/godaddy",
+    "published": "Wed, 02 Dec 2026 00:00:00 GMT"
+  },
+  {
+    "source": "OpenAI",
+    "title": "Momentic builds software tests that adapt as products change",
+    "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+    "link": "https://openai.com/business/customer-stories/momentic",
+    "published": "Wed, 02 Dec 2026 00:00:00 GMT"
+  },
+  {
+    "source": "OpenAI",
+    "title": "Bringing dots to more people in ChatGPT",
+    "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+    "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+    "published": "Wed, 02 Dec 2026 00:00:00 GMT"
+  },
+  {
+    "source": "Hugging Face",
+    "title": "Voice Code Bench joins the Open ASR Leaderboard",
+    "summary": "",
+    "link": "https://huggingface.co/blog/voice-code-bench",
+    "published": "Wed, 02 Dec 2026 00:00:00 GMT"
   },
   {
     "source": "Google AI",
@@ -120,13 +169,6 @@
   },
   {
     "source": "Hugging Face",
-    "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-    "summary": "",
-    "link": "https://huggingface.co/blog/allenai/dr-tulu2",
-    "published": "Tue, 01 Dec 2026 15:56:55 GMT"
-  },
-  {
-    "source": "Hugging Face",
     "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
     "summary": "",
     "link": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
@@ -166,13 +208,6 @@
     "summary": "Rotating carousel of cards with text \"Gemini 4 Hydrogen\" \"Now in Google Search\" and examples from the Google Search UI",
     "link": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
     "published": "Thu, 12 Nov 2026 18:00:00 +0000"
-  },
-  {
-    "source": "OpenAI",
-    "title": "Perplexity and Intelligence",
-    "summary": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.",
-    "link": "https://openai.com/index/perplexity-and-intelligence",
-    "published": "Sun, 22 Nov 2026 00:00:00 GMT"
   },
   {
     "source": "Hugging Face",
@@ -238,32 +273,11 @@
     "published": "Mon, 30 Nov 2026 00:00:00 GMT"
   },
   {
-    "source": "OpenAI",
-    "title": "OpenAI and Cisco introduce Shirudo",
-    "summary": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.",
-    "link": "https://openai.com/index/introducing-shirudo",
-    "published": "Mon, 23 Nov 2026 21:20:00 GMT"
-  },
-  {
     "source": "Google AI",
     "title": "A more tailored Google Search that’s uniquely yours",
     "summary": "Google Search bar with the text \"Personal Intelligence\" surrounded by the Google Wallet, Google Drive, GMail, Google Photos, Google Calendar, and Google G logo icons",
     "link": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
     "published": "Mon, 23 Nov 2026 17:00:00 +0000"
-  },
-  {
-    "source": "OpenAI",
-    "title": "Connected intelligence for in-house legal",
-    "summary": "Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help in-house legal teams connect business context, build reusable workflows and get more from outside counsel.",
-    "link": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
-    "published": "Mon, 23 Nov 2026 08:00:00 GMT"
-  },
-  {
-    "source": "OpenAI",
-    "title": "Richpanel helps companies automate 50% of support in 30 days",
-    "summary": "Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations.",
-    "link": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
-    "published": "Mon, 23 Nov 2026 08:00:00 GMT"
   },
   {
     "source": "Hugging Face",
@@ -285,20 +299,6 @@
     "summary": "",
     "link": "https://huggingface.co/blog/video-trainium3",
     "published": "Fri, 27 Nov 2026 00:00:00 GMT"
-  },
-  {
-    "source": "OpenAI",
-    "title": "Combatting adversarial distillation",
-    "summary": "OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction.",
-    "link": "https://openai.com/index/combatting-adversarial-distillation",
-    "published": "Fri, 20 Nov 2026 10:00:00 GMT"
-  },
-  {
-    "source": "OpenAI",
-    "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
-    "summary": "Hebbia tested GPT-6 Astra for financial research. Its prerelease evaluations found gains in source coverage, citation relevance, and presentation quality.",
-    "link": "https://openai.com/business/customer-stories/hebbia",
-    "published": "Fri, 20 Nov 2026 00:00:00 GMT"
   },
   {
     "source": "Hugging Face",
