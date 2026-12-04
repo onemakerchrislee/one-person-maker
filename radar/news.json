@@ -28,13 +28,6 @@
     "published": "Wed, 11 Nov 2026 16:00:00 +0000"
   },
   {
-    "source": "Google AI",
-    "title": "Experience the art and legacy of Dr. Esther Mahlangu",
-    "summary": "A portrait of Dr Nontobeko Ntombela, Senior Lecturer, Department of Curatorial, Public and Visual Cultures, Wits School of Arts, University of the Witwatersrand",
-    "link": "https://blog.google/company-news/outreach-and-initiatives/arts-culture/esther-mahlangu/",
-    "published": "Wed, 11 Nov 2026 09:00:00 +0000"
-  },
-  {
     "source": "OpenAI",
     "title": "The demand for frontier intelligence",
     "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
@@ -50,17 +43,17 @@
   },
   {
     "source": "Hugging Face",
-    "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-    "summary": "",
-    "link": "https://huggingface.co/blog/allenai/molmoweb2",
-    "published": "Wed, 02 Dec 2026 15:59:23 GMT"
-  },
-  {
-    "source": "Hugging Face",
     "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
     "summary": "",
     "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
     "published": "Wed, 02 Dec 2026 15:06:47 GMT"
+  },
+  {
+    "source": "OpenAI",
+    "title": "Joint statement on transition to post-quantum cryptography",
+    "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+    "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+    "published": "Wed, 02 Dec 2026 08:00:00 GMT"
   },
   {
     "source": "OpenAI",
@@ -112,53 +105,11 @@
     "published": "Tue, 24 Nov 2026 13:00:00 GMT"
   },
   {
-    "source": "OpenAI",
-    "title": "Searching for distant planets with Astra",
-    "summary": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
-    "link": "https://openai.com/index/searching-for-distant-planets-with-astra",
-    "published": "Tue, 24 Nov 2026 11:00:00 GMT"
-  },
-  {
-    "source": "OpenAI",
-    "title": "How Intentful uses dots to make more time for growth",
-    "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-    "link": "https://openai.com/business/customer-stories/intentful-dots",
-    "published": "Tue, 24 Nov 2026 00:00:00 GMT"
-  },
-  {
-    "source": "OpenAI",
-    "title": "Clay helps sales teams win with Codex and ChatGPT",
-    "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
-    "link": "https://openai.com/business/customer-stories/clay-plugins-openai",
-    "published": "Tue, 24 Nov 2026 00:00:00 GMT"
-  },
-  {
-    "source": "OpenAI",
-    "title": "How iFood scales coding agents across 15,000 repositories",
-    "summary": "",
-    "link": "https://openai.com/business/customer-stories/ifood",
-    "published": "Tue, 24 Nov 2026 00:00:00 GMT"
-  },
-  {
     "source": "Google AI",
     "title": "Put Gemini to work for you",
     "summary": "A user interface displaying the prompt \"What can I get done for you?\" above an input box containing placeholder text \"Describe a task\".",
     "link": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
     "published": "Tue, 17 Nov 2026 17:00:00 +0000"
-  },
-  {
-    "source": "Google AI",
-    "title": "Gemini Intelligence: New features, on more devices",
-    "summary": "A man speaks into a phone. Text on the screen reads 'Gemini Intelligence'",
-    "link": "https://blog.google/products-and-platforms/platforms/android/gemini-intelligence-november-features-devices/",
-    "published": "Tue, 10 Nov 2026 19:00:00 +0000"
-  },
-  {
-    "source": "Google AI",
-    "title": "We’re bringing Adobe’s creative and productivity tools closer to your everyday Google apps.",
-    "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Adobe_snippet_hero.max-600x600.format-webp.webp\" />Google and Adobe are integrating creative and productivity tools. Edit PDFs in Drive and use Adobe AI in Gemini. See what’s new in this partnership.",
-    "link": "https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration/",
-    "published": "Tue, 10 Nov 2026 14:00:00 +0000"
   },
   {
     "source": "OpenAI",
@@ -208,6 +159,69 @@
     "summary": "Rotating carousel of cards with text \"Gemini 4 Hydrogen\" \"Now in Google Search\" and examples from the Google Search UI",
     "link": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
     "published": "Thu, 12 Nov 2026 18:00:00 +0000"
+  },
+  {
+    "source": "Google AI",
+    "title": "Introducing mid-conversation instructions in the Gemini API",
+    "summary": "Mid-conversation instruction and tool changes preview",
+    "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+    "published": "Thu, 03 Dec 2026 18:00:00 +0000"
+  },
+  {
+    "source": "Google AI",
+    "title": "The latest AI news we announced in November 2026",
+    "summary": "iframe showing a hero asset moving through image cards depicting different AI news updates",
+    "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+    "published": "Thu, 03 Dec 2026 17:00:00 +0000"
+  },
+  {
+    "source": "Hugging Face",
+    "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+    "summary": "",
+    "link": "https://huggingface.co/blog/allenai/molmo3",
+    "published": "Thu, 03 Dec 2026 15:55:32 GMT"
+  },
+  {
+    "source": "OpenAI",
+    "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+    "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+    "link": "https://openai.com/business/customer-stories/intuit",
+    "published": "Thu, 03 Dec 2026 14:00:00 GMT"
+  },
+  {
+    "source": "Google AI",
+    "title": "3 Gemini holiday trends — and prompts to try",
+    "summary": "Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a smartphone in the center, and a view of a city from an airplane window with a text prompt on the right.",
+    "link": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+    "published": "Thu, 03 Dec 2026 14:00:00 +0000"
+  },
+  {
+    "source": "OpenAI",
+    "title": "How we measure alignment",
+    "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+    "link": "https://openai.com/index/how-we-measure-alignment",
+    "published": "Thu, 03 Dec 2026 12:00:00 GMT"
+  },
+  {
+    "source": "OpenAI",
+    "title": "Pillsbury is rethinking access to its collective legal knowledge",
+    "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+    "link": "https://openai.com/business/customer-stories/pillsbury",
+    "published": "Thu, 03 Dec 2026 08:00:00 GMT"
+  },
+  {
+    "source": "Hugging Face",
+    "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+    "summary": "",
+    "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+    "published": "Thu, 03 Dec 2026 05:01:31 GMT"
+  },
+  {
+    "source": "Hugging Face",
+    "title": "Evaluating agents entirely on the Hub",
+    "summary": "",
+    "link": "https://huggingface.co/blog/agent-evals-on-the-hub",
+    "published": "Sat, 28 Nov 2026 00:00:00 GMT"
   },
   {
     "source": "Hugging Face",
@@ -280,13 +294,6 @@
     "published": "Mon, 23 Nov 2026 17:00:00 +0000"
   },
   {
-    "source": "Hugging Face",
-    "title": "How to build and maintain an agentic evaluation",
-    "summary": "",
-    "link": "https://huggingface.co/blog/agentic-evals",
-    "published": "Mon, 23 Nov 2026 00:00:00 GMT"
-  },
-  {
     "source": "Google AI",
     "title": "New Ask Maps features to help with holiday travel and prep",
     "summary": "tbd",
@@ -302,16 +309,9 @@
   },
   {
     "source": "Hugging Face",
-    "title": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
+    "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
     "summary": "",
-    "link": "https://huggingface.co/blog/inkling2mini",
-    "published": "Fri, 20 Nov 2026 00:00:00 GMT"
-  },
-  {
-    "source": "Hugging Face",
-    "title": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
-    "summary": "",
-    "link": "https://huggingface.co/blog/harness-adapters-at-scale",
-    "published": "Fri, 20 Nov 2026 00:00:00 GMT"
+    "link": "https://huggingface.co/blog/qwen4",
+    "published": "Fri, 04 Dec 2026 00:00:00 GMT"
   }
 ]
