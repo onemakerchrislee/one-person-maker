@@ -1,12 +1,5 @@
 [
   {
-    "source": "Hugging Face",
-    "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
-    "summary": "",
-    "link": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
-    "published": "Wed, 25 Nov 2026 00:00:00 GMT"
-  },
-  {
     "source": "Google AI",
     "title": "The Gemini app is now available on lower-memory Android devices.",
     "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_app_Android_social_share.max-600x600.format-webp.webp\" />The Google Gemini app now supports lower-memory Android devices. Access Gemini Live and custom image creation on your phone. Download the app today.",
@@ -96,13 +89,6 @@
     "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Google_Gemini_1.max-600x600.format-webp.webp\" />Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news.",
     "link": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
     "published": "Tue, 24 Nov 2026 16:00:00 +0000"
-  },
-  {
-    "source": "OpenAI",
-    "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-    "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
-    "link": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-    "published": "Tue, 24 Nov 2026 13:00:00 GMT"
   },
   {
     "source": "Google AI",
@@ -280,13 +266,6 @@
     "published": "Mon, 30 Nov 2026 00:00:00 GMT"
   },
   {
-    "source": "OpenAI",
-    "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-    "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
-    "link": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-    "published": "Mon, 30 Nov 2026 00:00:00 GMT"
-  },
-  {
     "source": "Google AI",
     "title": "A more tailored Google Search that’s uniquely yours",
     "summary": "Google Search bar with the text \"Personal Intelligence\" surrounded by the Google Wallet, Google Drive, GMail, Google Photos, Google Calendar, and Google G logo icons",
@@ -306,6 +285,27 @@
     "summary": "",
     "link": "https://huggingface.co/blog/video-trainium3",
     "published": "Fri, 27 Nov 2026 00:00:00 GMT"
+  },
+  {
+    "source": "OpenAI",
+    "title": "Expanding AI access for California’s public servants",
+    "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+    "link": "https://openai.com/index/expanding-ai-access-california-government",
+    "published": "Fri, 04 Dec 2026 16:00:00 GMT"
+  },
+  {
+    "source": "Hugging Face",
+    "title": "Ash: a leading Physical AI model built for the edge",
+    "summary": "",
+    "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+    "published": "Fri, 04 Dec 2026 15:30:06 GMT"
+  },
+  {
+    "source": "OpenAI",
+    "title": "Sierra completes 3 months of work in 2 days with Codex",
+    "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+    "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+    "published": "Fri, 04 Dec 2026 00:00:00 GMT"
   },
   {
     "source": "Hugging Face",
