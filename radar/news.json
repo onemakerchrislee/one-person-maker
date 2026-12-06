@@ -44,7 +44,7 @@
   {
     "source": "OpenAI",
     "title": "Joint statement on transition to post-quantum cryptography",
-    "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+    "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
     "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
     "published": "Wed, 02 Dec 2026 08:00:00 GMT"
   },
@@ -210,6 +210,13 @@
     "published": "Sat, 28 Nov 2026 00:00:00 GMT"
   },
   {
+    "source": "OpenAI",
+    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+    "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+    "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "published": "Sat, 05 Dec 2026 09:00:00 GMT"
+  },
+  {
     "source": "Hugging Face",
     "title": "State of Open Source on Hugging Face: Fall 2026",
     "summary": "",
@@ -257,13 +264,6 @@
     "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
     "link": "https://openai.com/business/customer-stories/netomi-2026",
     "published": "Mon, 30 Nov 2026 08:00:00 GMT"
-  },
-  {
-    "source": "OpenAI",
-    "title": "People must remain in control of the future",
-    "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
-    "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-    "published": "Mon, 30 Nov 2026 00:00:00 GMT"
   },
   {
     "source": "Google AI",
