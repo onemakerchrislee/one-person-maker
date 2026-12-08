@@ -14,13 +14,6 @@
     "published": "Wed, 11 Nov 2026 18:00:00 +0000"
   },
   {
-    "source": "Google AI",
-    "title": "Try Tabletop: Customizable, collaborative spaces for groups to plan, play and do more together.",
-    "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/labs_tabletop_blog_image_2784x1.max-600x600.format-webp.webp\" />Tabletop is a new Google Labs experiment for group collaboration. Build interactive itineraries, polls, and brackets with your team. Join the waitlist.",
-    "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/tabletop/",
-    "published": "Wed, 11 Nov 2026 16:00:00 +0000"
-  },
-  {
     "source": "OpenAI",
     "title": "The demand for frontier intelligence",
     "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
@@ -117,13 +110,6 @@
     "summary": "",
     "link": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
     "published": "Thu, 26 Nov 2026 11:37:17 GMT"
-  },
-  {
-    "source": "Hugging Face",
-    "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-    "summary": "",
-    "link": "https://huggingface.co/blog/training-swarms",
-    "published": "Thu, 26 Nov 2026 00:00:00 GMT"
   },
   {
     "source": "Google AI",
@@ -278,6 +264,20 @@
     "summary": "tbd",
     "link": "https://blog.google/products-and-platforms/products/maps/ask-maps-holiday-travel-features-2026/",
     "published": "Mon, 16 Nov 2026 14:00:00 +0000"
+  },
+  {
+    "source": "Google AI",
+    "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+    "summary": "Abstract intersecting boxes",
+    "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+    "published": "Mon, 07 Dec 2026 18:00:00 +0000"
+  },
+  {
+    "source": "Hugging Face",
+    "title": "Harness Adapters for All, Now!",
+    "summary": "",
+    "link": "https://huggingface.co/blog/harness-adapters-for-all",
+    "published": "Mon, 07 Dec 2026 00:00:00 GMT"
   },
   {
     "source": "Hugging Face",
