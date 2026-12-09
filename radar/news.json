@@ -7,13 +7,6 @@
     "published": "Wed, 18 Nov 2026 17:00:00 +0000"
   },
   {
-    "source": "Google AI",
-    "title": "Gemini Decisions API: Fast, calibrated multimodal decisions",
-    "summary": "Meet the Gemini Decisions API, powered by our state-of-the-art model Gemini Decision for fast, calibrated multimodal decisions.",
-    "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
-    "published": "Wed, 11 Nov 2026 18:00:00 +0000"
-  },
-  {
     "source": "OpenAI",
     "title": "The demand for frontier intelligence",
     "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
@@ -63,13 +56,6 @@
     "published": "Wed, 02 Dec 2026 00:00:00 GMT"
   },
   {
-    "source": "OpenAI",
-    "title": "Bringing dots to more people in ChatGPT",
-    "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
-    "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-    "published": "Wed, 02 Dec 2026 00:00:00 GMT"
-  },
-  {
     "source": "Hugging Face",
     "title": "Voice Code Bench joins the Open ASR Leaderboard",
     "summary": "",
@@ -91,11 +77,53 @@
     "published": "Tue, 17 Nov 2026 17:00:00 +0000"
   },
   {
+    "source": "Hugging Face",
+    "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+    "summary": "",
+    "link": "https://huggingface.co/blog/allenai/specter3",
+    "published": "Tue, 08 Dec 2026 20:06:21 GMT"
+  },
+  {
     "source": "OpenAI",
-    "title": "OpenAI and AWS expand partnership at re:Invent",
-    "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-    "link": "https://openai.com/index/openai-aws-reinvent-2026",
-    "published": "Tue, 01 Dec 2026 16:30:00 GMT"
+    "title": "Scaling a coordinated response to critical vulnerabilities",
+    "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+    "link": "https://openai.com/index/vulnerability-response-with-ai",
+    "published": "Tue, 08 Dec 2026 18:00:00 GMT"
+  },
+  {
+    "source": "Google AI",
+    "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+    "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-600x600.format-webp.webp\" />Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+    "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+    "published": "Tue, 08 Dec 2026 17:00:00 +0000"
+  },
+  {
+    "source": "Google AI",
+    "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+    "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analy.max-600x600.format-webp.webp\" />Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+    "link": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+    "published": "Tue, 08 Dec 2026 17:00:00 +0000"
+  },
+  {
+    "source": "OpenAI",
+    "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+    "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+    "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+    "published": "Tue, 08 Dec 2026 08:00:00 GMT"
+  },
+  {
+    "source": "OpenAI",
+    "title": "Millennium expands access to OpenAI models and expertise",
+    "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+    "link": "https://openai.com/index/millennium-expands-openai-access",
+    "published": "Tue, 08 Dec 2026 05:00:00 GMT"
+  },
+  {
+    "source": "Hugging Face",
+    "title": "Post-quantum SSH on the Hub",
+    "summary": "",
+    "link": "https://huggingface.co/blog/ssh-post-quantum",
+    "published": "Tue, 08 Dec 2026 00:00:00 GMT"
   },
   {
     "source": "Hugging Face",
@@ -103,13 +131,6 @@
     "summary": "",
     "link": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
     "published": "Tue, 01 Dec 2026 15:50:26 GMT"
-  },
-  {
-    "source": "Hugging Face",
-    "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-    "summary": "",
-    "link": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-    "published": "Thu, 26 Nov 2026 11:37:17 GMT"
   },
   {
     "source": "Google AI",
@@ -127,13 +148,6 @@
   },
   {
     "source": "Google AI",
-    "title": "Google Search gets a major upgrade with Gemini 4 Hydrogen",
-    "summary": "Rotating carousel of cards with text \"Gemini 4 Hydrogen\" \"Now in Google Search\" and examples from the Google Search UI",
-    "link": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
-    "published": "Thu, 12 Nov 2026 18:00:00 +0000"
-  },
-  {
-    "source": "Google AI",
     "title": "Introducing mid-conversation instructions in the Gemini API",
     "summary": "Mid-conversation instruction and tool changes preview",
     "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
@@ -145,13 +159,6 @@
     "summary": "iframe showing a hero asset moving through image cards depicting different AI news updates",
     "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
     "published": "Thu, 03 Dec 2026 17:00:00 +0000"
-  },
-  {
-    "source": "Hugging Face",
-    "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-    "summary": "",
-    "link": "https://huggingface.co/blog/allenai/molmo3",
-    "published": "Thu, 03 Dec 2026 15:55:32 GMT"
   },
   {
     "source": "OpenAI",
@@ -243,13 +250,6 @@
     "summary": "",
     "link": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
     "published": "Mon, 30 Nov 2026 11:16:32 GMT"
-  },
-  {
-    "source": "OpenAI",
-    "title": "Netomi unlocks the agentic web for the enterprise",
-    "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
-    "link": "https://openai.com/business/customer-stories/netomi-2026",
-    "published": "Mon, 30 Nov 2026 08:00:00 GMT"
   },
   {
     "source": "Google AI",
