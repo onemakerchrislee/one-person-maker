@@ -14,39 +14,11 @@
     "published": "Wed, 09 Dec 2026 19:14:53 GMT"
   },
   {
-    "source": "OpenAI",
-    "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-    "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-    "link": "https://openai.com/index/violence-interventions-in-chatgpt",
-    "published": "Wed, 09 Dec 2026 18:00:00 GMT"
-  },
-  {
-    "source": "Hugging Face",
-    "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-    "summary": "",
-    "link": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-    "published": "Wed, 09 Dec 2026 17:04:49 GMT"
-  },
-  {
     "source": "Google AI",
     "title": "We’re co-designing an AI research assistant for policymakers.",
     "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/01_Body_Photo_-_Policy_Compass_.max-600x600.format-webp.webp\" />Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
     "link": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
     "published": "Wed, 09 Dec 2026 17:00:00 +0000"
-  },
-  {
-    "source": "OpenAI",
-    "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-    "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-    "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
-    "published": "Wed, 09 Dec 2026 16:00:00 GMT"
-  },
-  {
-    "source": "OpenAI",
-    "title": "How much water and electricity does AI use?",
-    "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
-    "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-    "published": "Wed, 09 Dec 2026 09:00:00 GMT"
   },
   {
     "source": "Hugging Face",
@@ -56,25 +28,95 @@
     "published": "Wed, 09 Dec 2026 00:00:00 GMT"
   },
   {
-    "source": "Google AI",
-    "title": "How Gemini is changing the game for Golden State's organization and fans.",
-    "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Google_Gemini_1.max-600x600.format-webp.webp\" />Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news.",
-    "link": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
-    "published": "Tue, 24 Nov 2026 16:00:00 +0000"
+    "source": "Hugging Face",
+    "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+    "summary": "",
+    "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+    "published": "Tue, 15 Dec 2026 18:00:53 GMT"
   },
   {
     "source": "OpenAI",
-    "title": "Scaling a coordinated response to critical vulnerabilities",
-    "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
-    "link": "https://openai.com/index/vulnerability-response-with-ai",
-    "published": "Tue, 08 Dec 2026 18:00:00 GMT"
+    "title": "The judgement bubble",
+    "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+    "link": "https://openai.com/index/the-judgement-bubble",
+    "published": "Tue, 15 Dec 2026 18:00:00 GMT"
+  },
+  {
+    "source": "OpenAI",
+    "title": "Dynamic Weird Machine Programming",
+    "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+    "link": "https://openai.com/index/dynamic-weird-machine-programming",
+    "published": "Tue, 15 Dec 2026 18:00:00 GMT"
   },
   {
     "source": "Google AI",
-    "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-    "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-600x600.format-webp.webp\" />Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
-    "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-    "published": "Tue, 08 Dec 2026 17:00:00 +0000"
+    "title": "A more helpful creative agent in Google Flow",
+    "summary": "a video showing the flow launch film",
+    "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+    "published": "Tue, 15 Dec 2026 18:00:00 +0000"
+  },
+  {
+    "source": "Google AI",
+    "title": "How Gemini 4 is helping scientists accelerate their research",
+    "summary": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background.",
+    "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+    "published": "Tue, 15 Dec 2026 17:30:00 +0000"
+  },
+  {
+    "source": "Hugging Face",
+    "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+    "summary": "",
+    "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+    "published": "Tue, 15 Dec 2026 15:47:52 GMT"
+  },
+  {
+    "source": "Hugging Face",
+    "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+    "summary": "",
+    "link": "https://huggingface.co/blog/ibm-research/rad-tfm",
+    "published": "Tue, 15 Dec 2026 15:13:08 GMT"
+  },
+  {
+    "source": "Google AI",
+    "title": "How scientists really use AI, according to new data",
+    "summary": "Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy. AI in Science: Early insights.”",
+    "link": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+    "published": "Tue, 15 Dec 2026 15:00:00 +0000"
+  },
+  {
+    "source": "Google AI",
+    "title": "3 things we learned from 60 million AI interactions",
+    "summary": "Text \"AI & Economy ATLAS v2.0 2026\" over a wireframe globe shape. At the top right is the Google G",
+    "link": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+    "published": "Tue, 15 Dec 2026 14:00:00 +0000"
+  },
+  {
+    "source": "OpenAI",
+    "title": "How Meesho lets AI clear low-risk pull requests",
+    "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+    "link": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+    "published": "Tue, 15 Dec 2026 08:00:00 GMT"
+  },
+  {
+    "source": "OpenAI",
+    "title": "AI use is accelerating. So is the gap between companies.",
+    "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+    "link": "https://openai.com/index/enterprise-ai-in-2027",
+    "published": "Tue, 15 Dec 2026 06:00:00 GMT"
+  },
+  {
+    "source": "Hugging Face",
+    "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+    "summary": "",
+    "link": "https://huggingface.co/blog/diffusersjs",
+    "published": "Tue, 15 Dec 2026 00:00:00 GMT"
+  },
+  {
+    "source": "Hugging Face",
+    "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+    "summary": "",
+    "link": "https://huggingface.co/blog/phonon-small",
+    "published": "Tue, 15 Dec 2026 00:00:00 GMT"
   },
   {
     "source": "Google AI",
@@ -84,18 +126,11 @@
     "published": "Tue, 08 Dec 2026 17:00:00 +0000"
   },
   {
-    "source": "OpenAI",
-    "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-    "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
-    "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-    "published": "Tue, 08 Dec 2026 08:00:00 GMT"
-  },
-  {
-    "source": "OpenAI",
-    "title": "Millennium expands access to OpenAI models and expertise",
-    "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
-    "link": "https://openai.com/index/millennium-expands-openai-access",
-    "published": "Tue, 08 Dec 2026 05:00:00 GMT"
+    "source": "Google AI",
+    "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+    "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-600x600.format-webp.webp\" />Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+    "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+    "published": "Tue, 08 Dec 2026 17:00:00 +0000"
   },
   {
     "source": "Hugging Face",
@@ -103,13 +138,6 @@
     "summary": "",
     "link": "https://huggingface.co/blog/ssh-post-quantum",
     "published": "Tue, 08 Dec 2026 00:00:00 GMT"
-  },
-  {
-    "source": "Hugging Face",
-    "title": "The Open Data Behind Nemotron Models",
-    "summary": "",
-    "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-    "published": "Thu, 10 Dec 2026 19:15:09 GMT"
   },
   {
     "source": "Google AI",
@@ -161,25 +189,11 @@
     "published": "Thu, 10 Dec 2026 14:00:00 GMT"
   },
   {
-    "source": "OpenAI",
-    "title": "Additional privacy information for Australian users",
-    "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
-    "link": "https://openai.com/policies/au-privacy-information",
-    "published": "Thu, 10 Dec 2026 12:00:00 GMT"
-  },
-  {
     "source": "Hugging Face",
     "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
     "summary": "",
     "link": "https://huggingface.co/blog/qvac/transcribepsy2",
     "published": "Thu, 10 Dec 2026 09:18:08 GMT"
-  },
-  {
-    "source": "OpenAI",
-    "title": "Reconstructing molecular structures with AI",
-    "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
-    "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-    "published": "Thu, 10 Dec 2026 08:00:00 GMT"
   },
   {
     "source": "Hugging Face",
@@ -217,32 +231,53 @@
     "published": "Thu, 03 Dec 2026 17:00:00 +0000"
   },
   {
-    "source": "Google AI",
-    "title": "3 Gemini holiday trends — and prompts to try",
-    "summary": "Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a smartphone in the center, and a view of a city from an airplane window with a text prompt on the right.",
-    "link": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-    "published": "Thu, 03 Dec 2026 14:00:00 +0000"
+    "source": "OpenAI",
+    "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+    "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+    "link": "https://openai.com/index/norad-tracks-santa-2026",
+    "published": "Mon, 14 Dec 2026 20:00:00 GMT"
   },
   {
     "source": "OpenAI",
-    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-    "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
-    "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-    "published": "Sat, 05 Dec 2026 09:00:00 GMT"
+    "title": "Meet Skydive",
+    "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+    "link": "https://openai.com/index/meet-skydive",
+    "published": "Mon, 14 Dec 2026 18:00:00 GMT"
   },
   {
-    "source": "Google AI",
-    "title": "How agents are reshaping software engineering",
-    "summary": "Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt.",
-    "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-    "published": "Mon, 30 Nov 2026 17:00:00 +0000"
+    "source": "OpenAI",
+    "title": "Is insurance the answer?",
+    "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+    "link": "https://openai.com/index/is-insurance-the-answer",
+    "published": "Mon, 14 Dec 2026 18:00:00 GMT"
   },
   {
-    "source": "Google AI",
-    "title": "We're rolling out a new model training control for Search Services History.",
-    "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-600x600.format-webp.webp\" />Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
-    "link": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-    "published": "Mon, 30 Nov 2026 15:00:00 +0000"
+    "source": "OpenAI",
+    "title": "Preserving human understanding in the age of superintelligence",
+    "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+    "link": "https://openai.com/index/preserving-human-understanding",
+    "published": "Mon, 14 Dec 2026 12:00:00 GMT"
+  },
+  {
+    "source": "OpenAI",
+    "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+    "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+    "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+    "published": "Mon, 14 Dec 2026 00:00:00 GMT"
+  },
+  {
+    "source": "OpenAI",
+    "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+    "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+    "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+    "published": "Mon, 14 Dec 2026 00:00:00 GMT"
+  },
+  {
+    "source": "OpenAI",
+    "title": "How teams across MIXI build software with Codex",
+    "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+    "link": "https://openai.com/business/customer-stories/mixi-codex",
+    "published": "Mon, 14 Dec 2026 00:00:00 GMT"
   },
   {
     "source": "Google AI",
@@ -250,13 +285,6 @@
     "summary": "Abstract intersecting boxes",
     "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
     "published": "Mon, 07 Dec 2026 18:00:00 +0000"
-  },
-  {
-    "source": "Hugging Face",
-    "title": "Harness Adapters for All, Now!",
-    "summary": "",
-    "link": "https://huggingface.co/blog/harness-adapters-for-all",
-    "published": "Mon, 07 Dec 2026 00:00:00 GMT"
   },
   {
     "source": "OpenAI",
@@ -285,33 +313,5 @@
     "summary": "",
     "link": "https://huggingface.co/blog/hf-s3ream",
     "published": "Fri, 11 Dec 2026 00:00:00 GMT"
-  },
-  {
-    "source": "OpenAI",
-    "title": "Expanding AI access for California’s public servants",
-    "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-    "link": "https://openai.com/index/expanding-ai-access-california-government",
-    "published": "Fri, 04 Dec 2026 16:00:00 GMT"
-  },
-  {
-    "source": "Hugging Face",
-    "title": "Ash: a leading Physical AI model built for the edge",
-    "summary": "",
-    "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-    "published": "Fri, 04 Dec 2026 15:30:06 GMT"
-  },
-  {
-    "source": "OpenAI",
-    "title": "Sierra completes 3 months of work in 2 days with Codex",
-    "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-    "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-    "published": "Fri, 04 Dec 2026 00:00:00 GMT"
-  },
-  {
-    "source": "Hugging Face",
-    "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-    "summary": "",
-    "link": "https://huggingface.co/blog/qwen4",
-    "published": "Fri, 04 Dec 2026 00:00:00 GMT"
   }
 ]
