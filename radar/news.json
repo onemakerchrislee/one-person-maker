@@ -1,5 +1,12 @@
 [
   {
+    "source": "OpenAI",
+    "title": "How Deutsche Telekom turns conversation into connection",
+    "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+    "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+    "published": "Wed, 16 Dec 2026 00:00:00 GMT"
+  },
+  {
     "source": "Google AI",
     "title": "Try your Google AI Ultra plan in eligible coding agents",
     "summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
@@ -36,16 +43,16 @@
   },
   {
     "source": "OpenAI",
-    "title": "The judgement bubble",
-    "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-    "link": "https://openai.com/index/the-judgement-bubble",
+    "title": "Dynamic Weird Machine Programming",
+    "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+    "link": "https://openai.com/index/dynamic-weird-machine-programming",
     "published": "Tue, 15 Dec 2026 18:00:00 GMT"
   },
   {
     "source": "OpenAI",
-    "title": "Dynamic Weird Machine Programming",
-    "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-    "link": "https://openai.com/index/dynamic-weird-machine-programming",
+    "title": "The judgement bubble",
+    "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+    "link": "https://openai.com/index/the-judgement-bubble",
     "published": "Tue, 15 Dec 2026 18:00:00 GMT"
   },
   {
@@ -182,13 +189,6 @@
     "published": "Thu, 10 Dec 2026 15:00:00 GMT"
   },
   {
-    "source": "OpenAI",
-    "title": "Honoring human rights defenders",
-    "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
-    "link": "https://openai.com/index/honoring-human-rights-defenders",
-    "published": "Thu, 10 Dec 2026 14:00:00 GMT"
-  },
-  {
     "source": "Hugging Face",
     "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
     "summary": "",
@@ -260,9 +260,9 @@
   },
   {
     "source": "OpenAI",
-    "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-    "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
-    "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+    "title": "How teams across MIXI build software with Codex",
+    "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+    "link": "https://openai.com/business/customer-stories/mixi-codex",
     "published": "Mon, 14 Dec 2026 00:00:00 GMT"
   },
   {
@@ -274,9 +274,9 @@
   },
   {
     "source": "OpenAI",
-    "title": "How teams across MIXI build software with Codex",
-    "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
-    "link": "https://openai.com/business/customer-stories/mixi-codex",
+    "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+    "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+    "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
     "published": "Mon, 14 Dec 2026 00:00:00 GMT"
   },
   {
