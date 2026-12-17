@@ -1,9 +1,37 @@
 [
   {
+    "source": "Google AI",
+    "title": "Advancing frontier cyber defense with Gemini Titanium",
+    "summary": "Gemini Titanium logo on a metallic blue background",
+    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "published": "Wed, 16 Dec 2026 16:00:00 +0000"
+  },
+  {
+    "source": "Hugging Face",
+    "title": "Hugging Face Memo Series",
+    "summary": "",
+    "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+    "published": "Wed, 16 Dec 2026 12:20:44 GMT"
+  },
+  {
     "source": "OpenAI",
     "title": "How Deutsche Telekom turns conversation into connection",
-    "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+    "summary": "<p>Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.</p>",
     "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+    "published": "Wed, 16 Dec 2026 00:00:00 GMT"
+  },
+  {
+    "source": "OpenAI",
+    "title": "How Brex is testing Daybreak to speed up security reviews",
+    "summary": "<p>Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.</p>",
+    "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+    "published": "Wed, 16 Dec 2026 00:00:00 GMT"
+  },
+  {
+    "source": "Hugging Face",
+    "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+    "summary": "",
+    "link": "https://huggingface.co/blog/tokenizers-v1-release",
     "published": "Wed, 16 Dec 2026 00:00:00 GMT"
   },
   {
@@ -29,13 +57,6 @@
   },
   {
     "source": "Hugging Face",
-    "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
-    "summary": "",
-    "link": "https://huggingface.co/blog/recall-eval",
-    "published": "Wed, 09 Dec 2026 00:00:00 GMT"
-  },
-  {
-    "source": "Hugging Face",
     "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
     "summary": "",
     "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
@@ -44,14 +65,14 @@
   {
     "source": "OpenAI",
     "title": "Dynamic Weird Machine Programming",
-    "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+    "summary": "<p>OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.</p>",
     "link": "https://openai.com/index/dynamic-weird-machine-programming",
     "published": "Tue, 15 Dec 2026 18:00:00 GMT"
   },
   {
     "source": "OpenAI",
     "title": "The judgement bubble",
-    "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+    "summary": "<p>Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.</p>",
     "link": "https://openai.com/index/the-judgement-bubble",
     "published": "Tue, 15 Dec 2026 18:00:00 GMT"
   },
@@ -100,14 +121,14 @@
   {
     "source": "OpenAI",
     "title": "How Meesho lets AI clear low-risk pull requests",
-    "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+    "summary": "<p>Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.</p>",
     "link": "https://openai.com/business/customer-stories/meesho-code-review-codex",
     "published": "Tue, 15 Dec 2026 08:00:00 GMT"
   },
   {
     "source": "OpenAI",
     "title": "AI use is accelerating. So is the gap between companies.",
-    "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+    "summary": "<p>Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.</p>",
     "link": "https://openai.com/index/enterprise-ai-in-2027",
     "published": "Tue, 15 Dec 2026 06:00:00 GMT"
   },
@@ -127,24 +148,17 @@
   },
   {
     "source": "Google AI",
-    "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-    "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analy.max-600x600.format-webp.webp\" />Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
-    "link": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-    "published": "Tue, 08 Dec 2026 17:00:00 +0000"
-  },
-  {
-    "source": "Google AI",
     "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
     "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-600x600.format-webp.webp\" />Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
     "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
     "published": "Tue, 08 Dec 2026 17:00:00 +0000"
   },
   {
-    "source": "Hugging Face",
-    "title": "Post-quantum SSH on the Hub",
-    "summary": "",
-    "link": "https://huggingface.co/blog/ssh-post-quantum",
-    "published": "Tue, 08 Dec 2026 00:00:00 GMT"
+    "source": "Google AI",
+    "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+    "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analy.max-600x600.format-webp.webp\" />Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+    "link": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+    "published": "Tue, 08 Dec 2026 17:00:00 +0000"
   },
   {
     "source": "Google AI",
@@ -182,13 +196,6 @@
     "published": "Thu, 10 Dec 2026 15:05:52 GMT"
   },
   {
-    "source": "OpenAI",
-    "title": "Investing in San Francisco",
-    "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
-    "link": "https://openai.com/index/investing-in-san-francisco-housing",
-    "published": "Thu, 10 Dec 2026 15:00:00 GMT"
-  },
-  {
     "source": "Hugging Face",
     "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
     "summary": "",
@@ -224,59 +231,52 @@
     "published": "Thu, 03 Dec 2026 18:00:00 +0000"
   },
   {
-    "source": "Google AI",
-    "title": "The latest AI news we announced in November 2026",
-    "summary": "iframe showing a hero asset moving through image cards depicting different AI news updates",
-    "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-    "published": "Thu, 03 Dec 2026 17:00:00 +0000"
-  },
-  {
     "source": "OpenAI",
     "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-    "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+    "summary": "<p>Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.</p>",
     "link": "https://openai.com/index/norad-tracks-santa-2026",
     "published": "Mon, 14 Dec 2026 20:00:00 GMT"
   },
   {
     "source": "OpenAI",
     "title": "Meet Skydive",
-    "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+    "summary": "<p>Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.</p>",
     "link": "https://openai.com/index/meet-skydive",
     "published": "Mon, 14 Dec 2026 18:00:00 GMT"
   },
   {
     "source": "OpenAI",
     "title": "Is insurance the answer?",
-    "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+    "summary": "<p>Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.</p>",
     "link": "https://openai.com/index/is-insurance-the-answer",
     "published": "Mon, 14 Dec 2026 18:00:00 GMT"
   },
   {
     "source": "OpenAI",
     "title": "Preserving human understanding in the age of superintelligence",
-    "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+    "summary": "<p>OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.</p>",
     "link": "https://openai.com/index/preserving-human-understanding",
     "published": "Mon, 14 Dec 2026 12:00:00 GMT"
   },
   {
     "source": "OpenAI",
+    "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+    "summary": "<p>Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.</p>",
+    "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+    "published": "Mon, 14 Dec 2026 00:00:00 GMT"
+  },
+  {
+    "source": "OpenAI",
     "title": "How teams across MIXI build software with Codex",
-    "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+    "summary": "<p>MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.</p>",
     "link": "https://openai.com/business/customer-stories/mixi-codex",
     "published": "Mon, 14 Dec 2026 00:00:00 GMT"
   },
   {
     "source": "OpenAI",
     "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-    "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+    "summary": "<p>From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.</p>",
     "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-    "published": "Mon, 14 Dec 2026 00:00:00 GMT"
-  },
-  {
-    "source": "OpenAI",
-    "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-    "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
-    "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
     "published": "Mon, 14 Dec 2026 00:00:00 GMT"
   },
   {
@@ -289,14 +289,14 @@
   {
     "source": "OpenAI",
     "title": "Introducing GPT‑6.3 Astra",
-    "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+    "summary": "<p>We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.</p>",
     "link": "https://openai.com/index/introducing-gpt-6-3-astra",
     "published": "Fri, 11 Dec 2026 19:00:00 GMT"
   },
   {
     "source": "OpenAI",
     "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-    "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+    "summary": "<p>Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.</p>",
     "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
     "published": "Fri, 11 Dec 2026 00:00:00 GMT"
   },
