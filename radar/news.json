@@ -42,13 +42,6 @@
     "published": "Wed, 09 Dec 2026 22:30:00 +0000"
   },
   {
-    "source": "Hugging Face",
-    "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-    "summary": "",
-    "link": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-    "published": "Wed, 09 Dec 2026 19:14:53 GMT"
-  },
-  {
     "source": "Google AI",
     "title": "We’re co-designing an AI research assistant for policymakers.",
     "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/01_Body_Photo_-_Policy_Compass_.max-600x600.format-webp.webp\" />Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
@@ -56,24 +49,17 @@
     "published": "Wed, 09 Dec 2026 17:00:00 +0000"
   },
   {
-    "source": "Hugging Face",
-    "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-    "summary": "",
-    "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-    "published": "Tue, 15 Dec 2026 18:00:53 GMT"
+    "source": "OpenAI",
+    "title": "The judgement bubble",
+    "summary": "<p>Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.</p>",
+    "link": "https://openai.com/index/the-judgement-bubble",
+    "published": "Tue, 15 Dec 2026 18:00:00 GMT"
   },
   {
     "source": "OpenAI",
     "title": "Dynamic Weird Machine Programming",
     "summary": "<p>OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.</p>",
     "link": "https://openai.com/index/dynamic-weird-machine-programming",
-    "published": "Tue, 15 Dec 2026 18:00:00 GMT"
-  },
-  {
-    "source": "OpenAI",
-    "title": "The judgement bubble",
-    "summary": "<p>Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.</p>",
-    "link": "https://openai.com/index/the-judgement-bubble",
     "published": "Tue, 15 Dec 2026 18:00:00 GMT"
   },
   {
@@ -154,11 +140,67 @@
     "published": "Tue, 08 Dec 2026 17:00:00 +0000"
   },
   {
+    "source": "Hugging Face",
+    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+    "summary": "",
+    "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
+    "published": "Thu, 17 Dec 2026 19:24:18 GMT"
+  },
+  {
+    "source": "Hugging Face",
+    "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+    "summary": "",
+    "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+    "published": "Thu, 17 Dec 2026 17:52:43 GMT"
+  },
+  {
+    "source": "OpenAI",
+    "title": "Global post-election report",
+    "summary": "<p>OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.</p>",
+    "link": "https://openai.com/index/global-post-election-report",
+    "published": "Thu, 17 Dec 2026 17:00:00 GMT"
+  },
+  {
     "source": "Google AI",
-    "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-    "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analy.max-600x600.format-webp.webp\" />Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
-    "link": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-    "published": "Tue, 08 Dec 2026 17:00:00 +0000"
+    "title": "Introducing EmbeddingGemma for Biomedicine",
+    "summary": "EmbeddingGemma for Biomedicine",
+    "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+    "published": "Thu, 17 Dec 2026 17:00:00 +0000"
+  },
+  {
+    "source": "Google AI",
+    "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+    "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Finance_iOSApp_SocialShare_2784.max-600x600.format-webp_7tnTmM5.webp\" />The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
+    "link": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+    "published": "Thu, 17 Dec 2026 17:00:00 +0000"
+  },
+  {
+    "source": "Google AI",
+    "title": "What artists taught us about creative tools in 2026",
+    "summary": "Scrolling collage of various artistic works",
+    "link": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+    "published": "Thu, 17 Dec 2026 14:00:00 +0000"
+  },
+  {
+    "source": "OpenAI",
+    "title": "PerfectTed is making AI everyone’s advantage",
+    "summary": "<p>Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.</p>",
+    "link": "https://openai.com/business/customer-stories/perfectted",
+    "published": "Thu, 17 Dec 2026 00:00:00 GMT"
+  },
+  {
+    "source": "Hugging Face",
+    "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+    "summary": "",
+    "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+    "published": "Thu, 17 Dec 2026 00:00:00 GMT"
+  },
+  {
+    "source": "Hugging Face",
+    "title": "SmolSwarm: learning to collaborate through self-distillation",
+    "summary": "",
+    "link": "https://huggingface.co/blog/smolswarm",
+    "published": "Thu, 17 Dec 2026 00:00:00 GMT"
   },
   {
     "source": "Google AI",
@@ -190,13 +232,6 @@
   },
   {
     "source": "Hugging Face",
-    "title": "Training the next Olmo with Google Cloud TPUs",
-    "summary": "",
-    "link": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-    "published": "Thu, 10 Dec 2026 15:05:52 GMT"
-  },
-  {
-    "source": "Hugging Face",
     "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
     "summary": "",
     "link": "https://huggingface.co/blog/qvac/transcribepsy2",
@@ -208,27 +243,6 @@
     "summary": "",
     "link": "https://huggingface.co/blog/phonon-15-languages",
     "published": "Thu, 10 Dec 2026 00:00:00 GMT"
-  },
-  {
-    "source": "Hugging Face",
-    "title": "Accelerating Color’s beta development with open models",
-    "summary": "",
-    "link": "https://huggingface.co/blog/color-speech",
-    "published": "Thu, 10 Dec 2026 00:00:00 GMT"
-  },
-  {
-    "source": "Hugging Face",
-    "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
-    "summary": "",
-    "link": "https://huggingface.co/blog/evaleval-eu-ai-office",
-    "published": "Thu, 10 Dec 2026 00:00:00 GMT"
-  },
-  {
-    "source": "Google AI",
-    "title": "Introducing mid-conversation instructions in the Gemini API",
-    "summary": "Mid-conversation instruction and tool changes preview",
-    "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-    "published": "Thu, 03 Dec 2026 18:00:00 +0000"
   },
   {
     "source": "OpenAI",
@@ -260,13 +274,6 @@
   },
   {
     "source": "OpenAI",
-    "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-    "summary": "<p>Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.</p>",
-    "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-    "published": "Mon, 14 Dec 2026 00:00:00 GMT"
-  },
-  {
-    "source": "OpenAI",
     "title": "How teams across MIXI build software with Codex",
     "summary": "<p>MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.</p>",
     "link": "https://openai.com/business/customer-stories/mixi-codex",
@@ -280,25 +287,18 @@
     "published": "Mon, 14 Dec 2026 00:00:00 GMT"
   },
   {
-    "source": "Google AI",
-    "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-    "summary": "Abstract intersecting boxes",
-    "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-    "published": "Mon, 07 Dec 2026 18:00:00 +0000"
+    "source": "OpenAI",
+    "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+    "summary": "<p>Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.</p>",
+    "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+    "published": "Mon, 14 Dec 2026 00:00:00 GMT"
   },
   {
-    "source": "OpenAI",
-    "title": "Introducing GPT‑6.3 Astra",
-    "summary": "<p>We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.</p>",
-    "link": "https://openai.com/index/introducing-gpt-6-3-astra",
-    "published": "Fri, 11 Dec 2026 19:00:00 GMT"
-  },
-  {
-    "source": "OpenAI",
-    "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-    "summary": "<p>Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.</p>",
-    "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-    "published": "Fri, 11 Dec 2026 00:00:00 GMT"
+    "source": "Hugging Face",
+    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+    "summary": "",
+    "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+    "published": "Fri, 18 Dec 2026 05:00:13 GMT"
   },
   {
     "source": "Hugging Face",
