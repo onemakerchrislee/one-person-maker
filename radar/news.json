@@ -50,16 +50,16 @@
   },
   {
     "source": "OpenAI",
-    "title": "The judgement bubble",
-    "summary": "<p>Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.</p>",
-    "link": "https://openai.com/index/the-judgement-bubble",
+    "title": "Dynamic Weird Machine Programming",
+    "summary": "<p>OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.</p>",
+    "link": "https://openai.com/index/dynamic-weird-machine-programming",
     "published": "Tue, 15 Dec 2026 18:00:00 GMT"
   },
   {
     "source": "OpenAI",
-    "title": "Dynamic Weird Machine Programming",
-    "summary": "<p>OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.</p>",
-    "link": "https://openai.com/index/dynamic-weird-machine-programming",
+    "title": "The judgement bubble",
+    "summary": "<p>Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.</p>",
+    "link": "https://openai.com/index/the-judgement-bubble",
     "published": "Tue, 15 Dec 2026 18:00:00 GMT"
   },
   {
@@ -131,13 +131,6 @@
     "summary": "",
     "link": "https://huggingface.co/blog/phonon-small",
     "published": "Tue, 15 Dec 2026 00:00:00 GMT"
-  },
-  {
-    "source": "Google AI",
-    "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-    "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-600x600.format-webp.webp\" />Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
-    "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-    "published": "Tue, 08 Dec 2026 17:00:00 +0000"
   },
   {
     "source": "Hugging Face",
@@ -238,60 +231,32 @@
     "published": "Thu, 10 Dec 2026 09:18:08 GMT"
   },
   {
-    "source": "Hugging Face",
-    "title": "Phonon TTS now speaks 15 languages",
-    "summary": "",
-    "link": "https://huggingface.co/blog/phonon-15-languages",
-    "published": "Thu, 10 Dec 2026 00:00:00 GMT"
+    "source": "Google AI",
+    "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+    "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
+    "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+    "published": "Fri, 18 Dec 2026 16:00:00 +0000"
   },
   {
     "source": "OpenAI",
-    "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-    "summary": "<p>Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.</p>",
-    "link": "https://openai.com/index/norad-tracks-santa-2026",
-    "published": "Mon, 14 Dec 2026 20:00:00 GMT"
+    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+    "summary": "<p>OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.</p>",
+    "link": "https://openai.com/index/human-oversight-of-ai-research",
+    "published": "Fri, 18 Dec 2026 11:30:00 GMT"
   },
   {
     "source": "OpenAI",
-    "title": "Meet Skydive",
-    "summary": "<p>Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.</p>",
-    "link": "https://openai.com/index/meet-skydive",
-    "published": "Mon, 14 Dec 2026 18:00:00 GMT"
+    "title": "How we built Intelligent UI in ChatGPT",
+    "summary": "<p>Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.</p>",
+    "link": "https://openai.com/index/how-we-built-intelligent-ui",
+    "published": "Fri, 18 Dec 2026 08:00:00 GMT"
   },
   {
     "source": "OpenAI",
-    "title": "Is insurance the answer?",
-    "summary": "<p>Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.</p>",
-    "link": "https://openai.com/index/is-insurance-the-answer",
-    "published": "Mon, 14 Dec 2026 18:00:00 GMT"
-  },
-  {
-    "source": "OpenAI",
-    "title": "Preserving human understanding in the age of superintelligence",
-    "summary": "<p>OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.</p>",
-    "link": "https://openai.com/index/preserving-human-understanding",
-    "published": "Mon, 14 Dec 2026 12:00:00 GMT"
-  },
-  {
-    "source": "OpenAI",
-    "title": "How teams across MIXI build software with Codex",
-    "summary": "<p>MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.</p>",
-    "link": "https://openai.com/business/customer-stories/mixi-codex",
-    "published": "Mon, 14 Dec 2026 00:00:00 GMT"
-  },
-  {
-    "source": "OpenAI",
-    "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-    "summary": "<p>From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.</p>",
-    "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-    "published": "Mon, 14 Dec 2026 00:00:00 GMT"
-  },
-  {
-    "source": "OpenAI",
-    "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-    "summary": "<p>Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.</p>",
-    "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-    "published": "Mon, 14 Dec 2026 00:00:00 GMT"
+    "title": "Introducing GPT-Live-1.2 with full-duplex video",
+    "summary": "<p>GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.</p>",
+    "link": "https://openai.com/index/introducing-gpt-live-1-2",
+    "published": "Fri, 18 Dec 2026 08:00:00 GMT"
   },
   {
     "source": "Hugging Face",
@@ -299,6 +264,41 @@
     "summary": "",
     "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
     "published": "Fri, 18 Dec 2026 05:00:13 GMT"
+  },
+  {
+    "source": "OpenAI",
+    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+    "summary": "<p>Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.</p>",
+    "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+    "published": "Fri, 18 Dec 2026 00:00:00 GMT"
+  },
+  {
+    "source": "OpenAI",
+    "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+    "summary": "<p>GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.</p>",
+    "link": "https://openai.com/business/customer-stories/qodo",
+    "published": "Fri, 18 Dec 2026 00:00:00 GMT"
+  },
+  {
+    "source": "OpenAI",
+    "title": "Market beyond your means",
+    "summary": "<p>Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.</p>",
+    "link": "https://openai.com/index/market-beyond-your-means",
+    "published": "Fri, 18 Dec 2026 00:00:00 GMT"
+  },
+  {
+    "source": "OpenAI",
+    "title": "From better models to faster inference with Etched",
+    "summary": "<p>OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.</p>",
+    "link": "https://openai.com/index/faster-inference-with-etched",
+    "published": "Fri, 18 Dec 2026 00:00:00 GMT"
+  },
+  {
+    "source": "Hugging Face",
+    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+    "summary": "",
+    "link": "https://huggingface.co/blog/qwen4-harness-adapters",
+    "published": "Fri, 18 Dec 2026 00:00:00 GMT"
   },
   {
     "source": "Hugging Face",
