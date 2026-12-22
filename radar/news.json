@@ -21,13 +21,6 @@
     "published": "Wed, 16 Dec 2026 00:00:00 GMT"
   },
   {
-    "source": "OpenAI",
-    "title": "How Brex is testing Daybreak to speed up security reviews",
-    "summary": "<p>Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.</p>",
-    "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-    "published": "Wed, 16 Dec 2026 00:00:00 GMT"
-  },
-  {
     "source": "Hugging Face",
     "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
     "summary": "",
@@ -40,27 +33,6 @@
     "summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
     "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
     "published": "Wed, 09 Dec 2026 22:30:00 +0000"
-  },
-  {
-    "source": "Google AI",
-    "title": "We’re co-designing an AI research assistant for policymakers.",
-    "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/01_Body_Photo_-_Policy_Compass_.max-600x600.format-webp.webp\" />Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
-    "link": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
-    "published": "Wed, 09 Dec 2026 17:00:00 +0000"
-  },
-  {
-    "source": "OpenAI",
-    "title": "Dynamic Weird Machine Programming",
-    "summary": "<p>OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.</p>",
-    "link": "https://openai.com/index/dynamic-weird-machine-programming",
-    "published": "Tue, 15 Dec 2026 18:00:00 GMT"
-  },
-  {
-    "source": "OpenAI",
-    "title": "The judgement bubble",
-    "summary": "<p>Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.</p>",
-    "link": "https://openai.com/index/the-judgement-bubble",
-    "published": "Tue, 15 Dec 2026 18:00:00 GMT"
   },
   {
     "source": "Google AI",
@@ -103,20 +75,6 @@
     "summary": "Text \"AI & Economy ATLAS v2.0 2026\" over a wireframe globe shape. At the top right is the Google G",
     "link": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
     "published": "Tue, 15 Dec 2026 14:00:00 +0000"
-  },
-  {
-    "source": "OpenAI",
-    "title": "How Meesho lets AI clear low-risk pull requests",
-    "summary": "<p>Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.</p>",
-    "link": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-    "published": "Tue, 15 Dec 2026 08:00:00 GMT"
-  },
-  {
-    "source": "OpenAI",
-    "title": "AI use is accelerating. So is the gap between companies.",
-    "summary": "<p>Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.</p>",
-    "link": "https://openai.com/index/enterprise-ai-in-2027",
-    "published": "Tue, 15 Dec 2026 06:00:00 GMT"
   },
   {
     "source": "Hugging Face",
@@ -225,10 +183,59 @@
   },
   {
     "source": "Hugging Face",
-    "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
     "summary": "",
-    "link": "https://huggingface.co/blog/qvac/transcribepsy2",
-    "published": "Thu, 10 Dec 2026 09:18:08 GMT"
+    "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+    "published": "Mon, 21 Dec 2026 18:12:39 GMT"
+  },
+  {
+    "source": "Hugging Face",
+    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+    "summary": "",
+    "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+    "published": "Mon, 21 Dec 2026 17:08:49 GMT"
+  },
+  {
+    "source": "Google AI",
+    "title": "70 of our most helpful tips and prompts of 2026",
+    "summary": "Animated 2026 roundup banner cycling “Tips for” headlines across nine topics beside matching 3D everyday objects.",
+    "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+    "published": "Mon, 21 Dec 2026 16:00:00 +0000"
+  },
+  {
+    "source": "OpenAI",
+    "title": "Introducing OpenAI Voyager",
+    "summary": "<p>OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.</p>",
+    "link": "https://openai.com/index/voyager",
+    "published": "Mon, 21 Dec 2026 14:00:00 GMT"
+  },
+  {
+    "source": "OpenAI",
+    "title": "GPT-Ada helps physicists make progress on decades-old problems",
+    "summary": "<p>In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.</p>",
+    "link": "https://openai.com/index/gpt-ada-physics",
+    "published": "Mon, 21 Dec 2026 06:00:00 GMT"
+  },
+  {
+    "source": "OpenAI",
+    "title": "The next generation of game development",
+    "summary": "<p>OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.</p>",
+    "link": "https://openai.com/index/next-generation-game-development",
+    "published": "Mon, 21 Dec 2026 05:44:00 GMT"
+  },
+  {
+    "source": "OpenAI",
+    "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+    "summary": "<p>With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.</p>",
+    "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+    "published": "Mon, 21 Dec 2026 00:00:00 GMT"
+  },
+  {
+    "source": "OpenAI",
+    "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+    "summary": "<p>Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.</p>",
+    "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
+    "published": "Mon, 21 Dec 2026 00:00:00 GMT"
   },
   {
     "source": "Google AI",
@@ -259,17 +266,10 @@
     "published": "Fri, 18 Dec 2026 08:00:00 GMT"
   },
   {
-    "source": "Hugging Face",
-    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-    "summary": "",
-    "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-    "published": "Fri, 18 Dec 2026 05:00:13 GMT"
-  },
-  {
     "source": "OpenAI",
-    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-    "summary": "<p>Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.</p>",
-    "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+    "title": "From better models to faster inference with Etched",
+    "summary": "<p>OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.</p>",
+    "link": "https://openai.com/index/faster-inference-with-etched",
     "published": "Fri, 18 Dec 2026 00:00:00 GMT"
   },
   {
@@ -281,16 +281,16 @@
   },
   {
     "source": "OpenAI",
-    "title": "Market beyond your means",
-    "summary": "<p>Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.</p>",
-    "link": "https://openai.com/index/market-beyond-your-means",
+    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+    "summary": "<p>Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.</p>",
+    "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
     "published": "Fri, 18 Dec 2026 00:00:00 GMT"
   },
   {
     "source": "OpenAI",
-    "title": "From better models to faster inference with Etched",
-    "summary": "<p>OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.</p>",
-    "link": "https://openai.com/index/faster-inference-with-etched",
+    "title": "Market beyond your means",
+    "summary": "<p>Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.</p>",
+    "link": "https://openai.com/index/market-beyond-your-means",
     "published": "Fri, 18 Dec 2026 00:00:00 GMT"
   },
   {
