@@ -14,13 +14,6 @@
     "published": "Wed, 16 Dec 2026 12:20:44 GMT"
   },
   {
-    "source": "OpenAI",
-    "title": "How Deutsche Telekom turns conversation into connection",
-    "summary": "<p>Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.</p>",
-    "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-    "published": "Wed, 16 Dec 2026 00:00:00 GMT"
-  },
-  {
     "source": "Hugging Face",
     "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
     "summary": "",
@@ -33,6 +26,27 @@
     "summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
     "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
     "published": "Wed, 09 Dec 2026 22:30:00 +0000"
+  },
+  {
+    "source": "OpenAI",
+    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "summary": "<p>Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.</p>",
+    "link": "https://openai.com/index/chatgpt-financial-services-updates",
+    "published": "Tue, 22 Dec 2026 19:00:00 GMT"
+  },
+  {
+    "source": "OpenAI",
+    "title": "An update on OpenAI’s approach to safety cases",
+    "summary": "<p>OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.</p>",
+    "link": "https://openai.com/index/openai-safety-cases-update",
+    "published": "Tue, 22 Dec 2026 12:00:00 GMT"
+  },
+  {
+    "source": "OpenAI",
+    "title": "Opening an OpenAI Office in Canada",
+    "summary": "<p>OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.</p>",
+    "link": "https://openai.com/index/opening-an-openai-office-in-canada",
+    "published": "Tue, 22 Dec 2026 00:00:00 GMT"
   },
   {
     "source": "Google AI",
@@ -105,13 +119,6 @@
     "published": "Thu, 17 Dec 2026 17:52:43 GMT"
   },
   {
-    "source": "OpenAI",
-    "title": "Global post-election report",
-    "summary": "<p>OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.</p>",
-    "link": "https://openai.com/index/global-post-election-report",
-    "published": "Thu, 17 Dec 2026 17:00:00 GMT"
-  },
-  {
     "source": "Google AI",
     "title": "Introducing EmbeddingGemma for Biomedicine",
     "summary": "EmbeddingGemma for Biomedicine",
@@ -131,13 +138,6 @@
     "summary": "Scrolling collage of various artistic works",
     "link": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
     "published": "Thu, 17 Dec 2026 14:00:00 +0000"
-  },
-  {
-    "source": "OpenAI",
-    "title": "PerfectTed is making AI everyone’s advantage",
-    "summary": "<p>Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.</p>",
-    "link": "https://openai.com/business/customer-stories/perfectted",
-    "published": "Thu, 17 Dec 2026 00:00:00 GMT"
   },
   {
     "source": "Hugging Face",
@@ -274,9 +274,9 @@
   },
   {
     "source": "OpenAI",
-    "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-    "summary": "<p>GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.</p>",
-    "link": "https://openai.com/business/customer-stories/qodo",
+    "title": "Market beyond your means",
+    "summary": "<p>Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.</p>",
+    "link": "https://openai.com/index/market-beyond-your-means",
     "published": "Fri, 18 Dec 2026 00:00:00 GMT"
   },
   {
@@ -288,9 +288,9 @@
   },
   {
     "source": "OpenAI",
-    "title": "Market beyond your means",
-    "summary": "<p>Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.</p>",
-    "link": "https://openai.com/index/market-beyond-your-means",
+    "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+    "summary": "<p>GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.</p>",
+    "link": "https://openai.com/business/customer-stories/qodo",
     "published": "Fri, 18 Dec 2026 00:00:00 GMT"
   },
   {
