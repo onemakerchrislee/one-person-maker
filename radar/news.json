@@ -1,5 +1,19 @@
 [
   {
+    "source": "OpenAI",
+    "title": "Animating worlds",
+    "summary": "<p>A deeper preview of how artists can use AI to create and refine fully editable animations.</p>",
+    "link": "https://openai.com/index/animating-worlds",
+    "published": "Wed, 23 Dec 2026 00:00:00 GMT"
+  },
+  {
+    "source": "OpenAI",
+    "title": "A Sonnet for Another Machine",
+    "summary": "<p>OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.</p>",
+    "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "published": "Wed, 23 Dec 2026 00:00:00 GMT"
+  },
+  {
     "source": "Google AI",
     "title": "Advancing frontier cyber defense with Gemini Titanium",
     "summary": "Gemini Titanium logo on a metallic blue background",
@@ -267,9 +281,9 @@
   },
   {
     "source": "OpenAI",
-    "title": "From better models to faster inference with Etched",
-    "summary": "<p>OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.</p>",
-    "link": "https://openai.com/index/faster-inference-with-etched",
+    "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+    "summary": "<p>GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.</p>",
+    "link": "https://openai.com/business/customer-stories/qodo",
     "published": "Fri, 18 Dec 2026 00:00:00 GMT"
   },
   {
@@ -277,20 +291,6 @@
     "title": "Market beyond your means",
     "summary": "<p>Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.</p>",
     "link": "https://openai.com/index/market-beyond-your-means",
-    "published": "Fri, 18 Dec 2026 00:00:00 GMT"
-  },
-  {
-    "source": "OpenAI",
-    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-    "summary": "<p>Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.</p>",
-    "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-    "published": "Fri, 18 Dec 2026 00:00:00 GMT"
-  },
-  {
-    "source": "OpenAI",
-    "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-    "summary": "<p>GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.</p>",
-    "link": "https://openai.com/business/customer-stories/qodo",
     "published": "Fri, 18 Dec 2026 00:00:00 GMT"
   },
   {
