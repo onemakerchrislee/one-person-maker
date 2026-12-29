@@ -35,13 +35,6 @@
     "published": "Wed, 16 Dec 2026 00:00:00 GMT"
   },
   {
-    "source": "Google AI",
-    "title": "Try your Google AI Ultra plan in eligible coding agents",
-    "summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
-    "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-    "published": "Wed, 09 Dec 2026 22:30:00 +0000"
-  },
-  {
     "source": "OpenAI",
     "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
     "summary": "<p>Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.</p>",
@@ -194,6 +187,13 @@
     "summary": "A barn in a grass field",
     "link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
     "published": "Thu, 10 Dec 2026 16:00:00 +0000"
+  },
+  {
+    "source": "Google AI",
+    "title": "6 ways to stick to your 2027 resolutions with Search",
+    "summary": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each product",
+    "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+    "published": "Mon, 28 Dec 2026 16:00:00 +0000"
   },
   {
     "source": "Hugging Face",
