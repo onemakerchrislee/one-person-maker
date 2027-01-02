@@ -1,12 +1,5 @@
 [
   {
-    "source": "Hugging Face",
-    "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-    "summary": "",
-    "link": "https://huggingface.co/blog/agentic-resource-discovery",
-    "published": "Wed, 30 Dec 2026 00:00:00 GMT"
-  },
-  {
     "source": "OpenAI",
     "title": "Animating worlds",
     "summary": "<p>A deeper preview of how artists can use AI to create and refine fully editable animations.</p>",
@@ -131,6 +124,13 @@
     "summary": "",
     "link": "https://huggingface.co/blog/phonon-small",
     "published": "Tue, 15 Dec 2026 00:00:00 GMT"
+  },
+  {
+    "source": "Hugging Face",
+    "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+    "summary": "",
+    "link": "https://huggingface.co/blog/agentic-resource-discovery",
+    "published": "Thu, 31 Dec 2026 00:00:00 GMT"
   },
   {
     "source": "Hugging Face",
